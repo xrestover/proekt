@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="ru"><head>
+<title>КрымТур — Контакты</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<!-- шапка сайта -->
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="КрымТур — на главную"><span class="logo-text">КрымТур</span></a>
+    <button class="nav-toggle" aria-label="Открыть меню">☰</button>
+    <nav class="nav" aria-label="Навигация">
+      <a href="index.html">Главная</a>
+      <a href="tours.html">Туры</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container">
+    <div class="contact-top animate fade-up">
+      <h1>Контакты</h1>
+      <p class="muted">
+        Напишите нам — подскажем маршрут, цену и свободные даты. Обычно отвечаем в течение дня.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card animate fade-up">
+        <h2>Как связаться</h2>
+        <p><strong>Адрес:</strong> Республика Крым, г. Симферополь, ул. Шмидта, 9</p>
+        <p><strong>Телефон:</strong> <a href="tel:+78003025406">8 (800) 302‑54‑06</a></p>
+        <p><strong>Почта:</strong> <a href="mailto:info@krymtur.com">info@krymtur.com</a></p>
+        <p class="muted smalltext" style="margin-top:10px">Пн–Пт: 08:30–17:00 · Перерыв: 12:30–13:00</p>
+
+        <div class="social" aria-label="Соцсети">
+          <a class="social-link" href="https://vk.com/krymtour" target="_blank" rel="noopener" aria-label="VK"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.6 16.5c.3 0 .4-.2.4-.6v-2c0-.8.2-1.2.7-1.2.6 0 1.2.8 1.9 1.7.7 1 1 2.1 2.4 2.1h2.1c.6 0 .8-.3.5-.9-.2-.5-.9-1.6-1.9-2.8-.7-.9-.8-1 .1-2.2.6-.8 1.6-2.3 1.8-3 .1-.4-.1-.6-.5-.6h-2.4c-.5 0-.7.2-.9.6-.3.8-1 2.2-1.8 3.6-.6 1-1 .9-1-.1V7.2c0-.6-.2-.9-.7-.9h-2c-.4 0-.6.3-.6.5 0 .5.7.6.7 2v2.4c0 .6-.1.7-.4.7-.8 0-2.7-2.3-3.9-4.9-.2-.5-.4-.7-.9-.7H3.7c-.5 0-.7.2-.7.6 0 .5.8 3 3.7 6.4 1.9 2.3 4.6 3.5 5.9 3.5z"/></svg><span class="sr-only">VK</span></a>
+          <a class="social-link" href="https://t.me/Krymtur_bot" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 14.2 9.1 18c.4 0 .6-.2.8-.4l1.9-1.8 3.9 2.9c.7.4 1.2.2 1.4-.7l2.5-11.6c.2-1-.4-1.4-1.2-1.1L3.6 10.1c-1 .4-1 1 0 1.3l3.8 1.2 8.8-5.5c.4-.2.8-.1.5.2z"/></svg><span class="sr-only">Telegram</span></a>
+          <a class="social-link" href="mailto:info@krymtur.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-.4 2L12 12 4.4 7h15.2zM4 17V8.2l7.4 4.7a1 1 0 0 0 1.2 0L20 8.2V17H4z"/></svg><span class="sr-only">E-mail</span></a>
+        </div>
+      </div>
+
+      <div class="contact-card animate fade-up">
+        <h2>Оставить заявку</h2>
+        <!-- форма обратной связи -->
+
+<form class="form">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Телефон" required>
+          <textarea name="message" placeholder="Сообщение (какой тур, даты, вопросы)"></textarea>
+          <button class="btn primary" type="submit">Отправить заявку</button>
+          <p class="muted smalltext">Нажимая «Отправить», вы соглашаетесь на обработку данных.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-wrap animate fade-up">
+      <h2>Мы на карте</h2>
+      <div class="map">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?text=%D0%A1%D0%B8%D0%BC%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%20%D1%83%D0%BB.%20%D0%A8%D0%BC%D0%B8%D0%B4%D1%82%D0%B0%2C%209&z=16"
+          width="100%"
+          height="360"
+          frameborder="0"
+          allowfullscreen="true"
+          style="border:0;"
+          title="Карта — Симферополь, ул. Шмидта, 9"
+        ></iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- подвал сайта -->
+
+<footer class="footer">
+  <div class="container footer-simple">
+    <div class="footer-left">
+      <a class="logo" href="index.html"><span class="logo-text">КрымТур</span></a>
+      <p class="muted" style="margin-top:10px">Подберём маршрут под дату, компанию и уровень активности.</p>
+    </div>
+    <div class="footer-right">
+      <nav class="footer-nav" aria-label="Разделы сайта">
+        <a href="index.html">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="footer-social" aria-label="Соцсети">
+        <a class="social-link" href="https://vk.com/krymtour" target="_blank" rel="noopener" aria-label="VK"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.6 16.5c.3 0 .4-.2.4-.6v-2c0-.8.2-1.2.7-1.2.6 0 1.2.8 1.9 1.7.7 1 1 2.1 2.4 2.1h2.1c.6 0 .8-.3.5-.9-.2-.5-.9-1.6-1.9-2.8-.7-.9-.8-1 .1-2.2.6-.8 1.6-2.3 1.8-3 .1-.4-.1-.6-.5-.6h-2.4c-.5 0-.7.2-.9.6-.3.8-1 2.2-1.8 3.6-.6 1-1 .9-1-.1V7.2c0-.6-.2-.9-.7-.9h-2c-.4 0-.6.3-.6.5 0 .5.7.6.7 2v2.4c0 .6-.1.7-.4.7-.8 0-2.7-2.3-3.9-4.9-.2-.5-.4-.7-.9-.7H3.7c-.5 0-.7.2-.7.6 0 .5.8 3 3.7 6.4 1.9 2.3 4.6 3.5 5.9 3.5z"/></svg><span class="sr-only">VK</span></a>
+        <a class="social-link" href="https://t.me/Krymtur_bot" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 14.2 9.1 18c.4 0 .6-.2.8-.4l1.9-1.8 3.9 2.9c.7.4 1.2.2 1.4-.7l2.5-11.6c.2-1-.4-1.4-1.2-1.1L3.6 10.1c-1 .4-1 1 0 1.3l3.8 1.2 8.8-5.5c.4-.2.8-.1.5.2z"/></svg><span class="sr-only">Telegram</span></a>
+        <a class="social-link" href="mailto:info@krymtur.com" aria-label="E-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-.4 2L12 12 4.4 7h15.2zM4 17V8.2l7.4 4.7a1 1 0 0 0 1.2 0L20 8.2V17H4z"/></svg><span class="sr-only">E-mail</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span class="smalltext">© 2026 КрымТур. Все права защищены.</span>
+  </div>
+</footer>
+
+<script src='script.js'></script></body></html>
